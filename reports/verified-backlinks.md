@@ -1,8 +1,8 @@
 # TopPSArena — verified backlink evidence
 
-Updated: 2026-12-17T23:37:31.085Z
+Updated: 2026-12-18T15:00:39.793Z
 
-## Public HTML-verified backlinks (6)
+## Public HTML-verified backlinks (4)
 
 Counted only after an independently fetched public listing has an HTML anchor to https://toppsarena.com. A green workflow or accepted API response is not a backlink.
 
@@ -12,8 +12,6 @@ Counted only after an independently fetched public listing has an HTML anchor to
 | CurlShip | https://curlship.com/l/11593 | noopener nofollow |
 | PromoteIndex | https://promoteindex.com/p/toppsarena | nofollow ugc noopener |
 | PRKatalog | https://prkatalog.info/sites/toppsarena | noopener |
-| MeWebLink | https://meweblink.com/site/7491-toppsarena-com/ | ugc nofollow noopener noreferrer |
-| Zearches | https://zearches.com/site/gaming-esports/toppsarena-com-f530c20950 | ugc nofollow noopener noreferrer |
 
 ## Public provider API records — HTML link not proven (1)
 
