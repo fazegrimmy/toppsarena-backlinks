@@ -15,7 +15,7 @@
         "destination": "https://toppsarena.com/",
         "rel": "noopener noreferrer",
         "followed": true,
-        "checkedAt": "2026-12-22T15:51:11.912Z"
+        "checkedAt": "2026-12-23T00:28:04.524Z"
       }
     },
     "CurlShip": {
@@ -33,7 +33,7 @@
         "destination": "https://toppsarena.com/?ref=curlship",
         "rel": "noopener nofollow",
         "followed": false,
-        "checkedAt": "2026-12-22T15:51:12.446Z"
+        "checkedAt": "2026-12-23T00:28:05.178Z"
       }
     },
     "TechTools Launchpad": {
@@ -51,7 +51,7 @@
         "destination": "https://toppsarena.com",
         "rel": "unknown; page may render with JavaScript",
         "followed": null,
-        "checkedAt": "2026-12-22T15:51:13.437Z"
+        "checkedAt": "2026-12-23T00:28:06.230Z"
       }
     },
     "PromoteIndex": {
@@ -69,7 +69,7 @@
         "destination": "https://toppsarena.com/",
         "rel": "nofollow ugc noopener",
         "followed": false,
-        "checkedAt": "2026-12-22T15:51:14.296Z"
+        "checkedAt": "2026-12-23T00:28:06.828Z"
       }
     },
     "LaunchAgentic": {
@@ -84,7 +84,7 @@
       "verification": {
         "status": "not_verifiable",
         "reason": "HTTP 404",
-        "checkedAt": "2026-12-22T15:51:14.839Z"
+        "checkedAt": "2026-12-23T00:28:07.284Z"
       }
     },
     "PostLaunchKit": {
@@ -98,7 +98,7 @@
       },
       "review": {
         "status": "rejected",
-        "checkedAt": "2026-12-22T15:51:15.290Z"
+        "checkedAt": "2026-12-23T00:28:07.521Z"
       }
     },
     "LaunchSignal": {
@@ -112,7 +112,7 @@
       },
       "review": {
         "status": "pending_or_unavailable",
-        "checkedAt": "2026-12-22T15:51:15.411Z"
+        "checkedAt": "2026-12-23T00:28:07.689Z"
       }
     }
   },
@@ -125,7 +125,7 @@
         "destination": "https://toppsarena.com/",
         "rel": "noopener",
         "followed": true,
-        "checkedAt": "2026-12-22T15:51:16.817Z"
+        "checkedAt": "2026-12-23T00:28:08.881Z"
       }
     },
     "MeWebLink": {
@@ -136,7 +136,7 @@
         "destination": "https://toppsarena.com/",
         "rel": "ugc nofollow noopener noreferrer",
         "followed": false,
-        "checkedAt": "2026-12-22T15:51:16.972Z"
+        "checkedAt": "2026-12-23T00:28:09.229Z"
       }
     },
     "Zearches": {
@@ -147,9 +147,9 @@
         "destination": "https://toppsarena.com/",
         "rel": "ugc nofollow noopener noreferrer",
         "followed": false,
-        "checkedAt": "2026-12-22T15:51:17.209Z"
+        "checkedAt": "2026-12-23T00:28:09.574Z"
       }
     }
   },
-  "updatedAt": "2026-12-22T15:51:17.605Z"
+  "updatedAt": "2026-12-23T00:28:09.864Z"
 }
