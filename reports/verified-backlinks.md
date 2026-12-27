@@ -1,6 +1,6 @@
 # TopPSArena — verified backlink evidence
 
-Updated: 2026-12-26T23:39:13.296Z
+Updated: 2026-12-27T15:18:56.248Z
 
 ## Public HTML-verified backlinks (6)
 
@@ -31,6 +31,6 @@ Counted only after an independently fetched public listing has an HTML anchor to
 | PromoteIndex | 201 | api_accepted_not_yet_verified | — | verified_published |
 | LaunchAgentic | 200 | already_listed | — | not_verifiable |
 | PostLaunchKit | 202 | queued_not_published | rejected | pending |
-| LaunchSignal | 201 | queued_not_published | pending_or_unavailable | pending |
+| LaunchSignal | 201 | queued_not_published | check_unavailable | pending |
 
 Failed retrieval and JS-only API records are not counted. No paid listings, CAPTCHA bypasses, or reciprocal links are used.
